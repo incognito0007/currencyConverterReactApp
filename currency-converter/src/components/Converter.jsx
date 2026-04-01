@@ -4,7 +4,7 @@ import { fetchRates } from "../services/currencyApi";
 const Converter = () => {
   const [amount, setAmount] = useState(1);
   const [fromCurrency, setFromCurrency] = useState("USD");
-  const [toCurrency, setToCurrency] = useState("EUR");
+  const [toCurrency, setToCurrency] = useState("INR");
   const [rates, setRates] = useState({});
 
   // Fetch exchange rates when the component mounts or when fromCurrency changes
